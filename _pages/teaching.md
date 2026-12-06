@@ -13,7 +13,7 @@ redirect_from:
 ### Courses I'm scheduled to teach in the upcoming academic year (2026-2027)
 Fall   2026 : CMPSC 110<br>
 Winter 2027 : CMPSC 16, CMPTGCS 2<br>
-Spring 2027 : CMPSC 25, CMPSC 64<br>
+Spring 2027 : CMPSC 25 (new course), CMPSC 64<br>
 
 ### CMPSC courses I teach at UCSB:
 CMPSC 8/W8: Introduction to Computer Science<br>
@@ -26,7 +26,8 @@ CMPSC 110 : Introduction to Research in Computer Science (for ERSP)<br>
 CMPSC 111 : Introduction to Computational Science<br>
 CMPSC 154 : Computer Architecture<br>
 CMPSC 176A: Introduction to Computer Communication Network<br>
-CMPTGCS 2 : Foundations of Computer Science (for CCS Computing)<br>
+CMPTGCS 2 : Foundations of Computer Science (for the College of Creative Studies, CS major)<br>
+
 <div class="less_important_text">
 <h3>Past CMPSC Courses:</h3>
 <p>
@@ -43,7 +44,7 @@ CMPTGCS 2 : Foundations of Computer Science (for CCS Computing)<br>
 </p>
 <h3>Past Communication/Social Science Courses & Workshops:</h3>
 <p>
-COMM 88   : Research Methods <br>
+COMM 88   : Communication Research Methods <br>
 COMM 169  : Social Networks <br>
 COMM 160DS: Data Science use in Communication Research <br>
 Workshop for Social Scientists on Web Data Extraction and Analysis (for CITS)<br>
